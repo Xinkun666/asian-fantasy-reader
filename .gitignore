@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Safe environment template
+!.env.example
+
+# Local planning artifact
+Asian Fantasy Ai Reader Project Plan.pdf
